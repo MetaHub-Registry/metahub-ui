@@ -4,6 +4,12 @@ Web frontend for [metahub-api](https://github.com/MetaHub-Registry/metahub-api) 
 
 Built with React, TypeScript, Vite, Tailwind CSS, and shadcn/ui.
 
+Part of [MetaHub Registry](https://github.com/MetaHub-Registry) — a profile-aware
+OCI registry.
+[Documentation](https://docs.metahub-registry.org/) ·
+[Quickstart](https://docs.metahub-registry.org/quickstart/)
+
+
 ## Features
 
 - **Authentik login** -- OIDC authentication via metahub-api's Authentik integration
